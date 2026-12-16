@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Citrus room — Brawl Stars Esports</title>
+  <title>Citrus room — Brawl Stars Esports 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet">
@@ -12,16 +12,14 @@
       --bg-main: #070807;
       --bg-card: #0e110e;
       --bg-card-hover: #141914;
-      --bg-panel: #111511;
       --yellow: #facc15;
       --yellow-glow: rgba(250, 204, 21, 0.35);
       --green: #22c55e;
-      --green-dark: #15803d;
       --green-glow: rgba(34, 197, 94, 0.25);
       --red: #ef4444;
       --text-main: #f3f4f6;
       --text-muted: #9ca3af;
-      --border: rgba(250, 204, 21, 0.18);
+      --border: rgba(250, 204, 21, 0.2);
     }
 
     * {
@@ -46,10 +44,10 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(7, 8, 7, 0.92);
+      background: rgba(7, 8, 7, 0.94);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
-      padding: 14px 20px;
+      padding: 14px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -59,13 +57,13 @@
     .brand-group {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
     .site-title {
       font-family: 'Orbitron', sans-serif;
-      font-size: clamp(1.35rem, 4vw, 2rem);
+      font-size: clamp(1.3rem, 4vw, 1.95rem);
       font-weight: 900;
       letter-spacing: 1px;
       background: linear-gradient(90deg, #fde047 0%, #facc15 55%, #4ade80 100%);
@@ -85,7 +83,7 @@
       background: rgba(34, 197, 94, 0.12);
       border: 1px solid rgba(34, 197, 94, 0.4);
       color: #4ade80;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       text-decoration: none;
       transition: all 0.2s ease;
@@ -108,7 +106,6 @@
       border-radius: 12px;
       background: var(--bg-card);
       border: 1px solid var(--border);
-      color: var(--yellow);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -130,11 +127,6 @@
       height: 5px;
       border-radius: 50%;
       background: var(--yellow);
-      transition: background 0.2s ease;
-    }
-
-    .dots-btn:hover span {
-      background: #4ade80;
     }
 
     .dropdown-menu {
@@ -194,20 +186,59 @@
     }
 
     .menu-badge {
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       padding: 2px 6px;
       border-radius: 6px;
       background: rgba(34, 197, 94, 0.2);
       color: #4ade80;
     }
 
-    /* MAIN CONTAINER */
+    /* MAIN */
     main {
       max-width: 1120px;
       margin: 0 auto;
-      padding: 28px 16px 60px;
+      padding: 20px 14px 60px;
     }
 
+    /* UPDATE BANNER */
+    .update-banner {
+      background: linear-gradient(90deg, rgba(250, 204, 21, 0.12) 0%, rgba(34, 197, 94, 0.12) 100%);
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .update-pill {
+      background: var(--yellow);
+      color: #070807;
+      font-size: 0.7rem;
+      font-weight: 900;
+      padding: 4px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .update-content h3 {
+      font-size: 0.94rem;
+      color: #fde047;
+      margin-bottom: 4px;
+      font-weight: 800;
+    }
+
+    .update-content p {
+      font-size: 0.82rem;
+      color: var(--text-main);
+      line-height: 1.45;
+    }
+
+    /* SECTIONS */
     .section {
       display: none;
     }
@@ -218,16 +249,16 @@
     }
 
     .section-header {
-      margin-bottom: 20px;
+      margin-bottom: 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
     }
 
     .section-title {
-      font-size: 1.35rem;
+      font-size: 1.25rem;
       font-weight: 800;
       color: var(--yellow);
       display: flex;
@@ -238,17 +269,106 @@
     .section-title::before {
       content: "";
       width: 6px;
-      height: 24px;
+      height: 22px;
       border-radius: 4px;
       background: linear-gradient(180deg, var(--yellow), var(--green));
     }
 
     .section-sub {
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--text-muted);
     }
 
-    /* TEAM RANKING LIST (STRICTLY IN ONE LINE PER TEAM) */
+    /* NEWS & MVP GRID */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .news-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      border-radius: 14px;
+      padding: 16px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .news-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--yellow);
+    }
+
+    .news-date {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #4ade80;
+      margin-bottom: 6px;
+      display: inline-block;
+      background: rgba(34, 197, 94, 0.14);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .news-card h3 {
+      font-size: 1rem;
+      color: #ffffff;
+      margin-bottom: 6px;
+      font-weight: 800;
+    }
+
+    .news-card p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.48;
+    }
+
+    /* BEST PLAYERS RATING */
+    .mvp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .mvp-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(250, 204, 21, 0.22);
+      border-left: 4px solid var(--yellow);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .mvp-team {
+      font-size: 0.76rem;
+      color: #4ade80;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .mvp-name {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .mvp-rank {
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 8px;
+      background: rgba(250, 204, 21, 0.15);
+      color: var(--yellow);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      white-space: nowrap;
+    }
+
+    /* TEAM RANKING LIST */
     .ranking-scroll-wrap {
       width: 100%;
       overflow-x: auto;
@@ -264,7 +384,7 @@
 
     .team-row {
       display: grid;
-      grid-template-columns: 54px 1.5fr 115px 125px 165px 135px;
+      grid-template-columns: 54px 1.4fr 115px 125px 165px 135px;
       align-items: center;
       gap: 10px;
       background: var(--bg-card);
@@ -278,7 +398,6 @@
     .team-row:hover {
       background: var(--bg-card-hover);
       border-color: rgba(250, 204, 21, 0.35);
-      transform: translateX(2px);
     }
 
     .team-row.rank-1 {
@@ -294,18 +413,11 @@
       text-align: center;
     }
 
-    .rank-1 .rank-num {
-      color: #fde047;
-      text-shadow: 0 0 10px var(--yellow-glow);
-    }
-
     .team-name {
       font-weight: 800;
       font-size: 1rem;
       color: #ffffff;
       white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
 
     .badge {
@@ -349,30 +461,27 @@
       font-weight: 800;
       cursor: pointer;
       transition: all 0.2s ease;
-      white-space: nowrap;
     }
 
     .roster-btn:hover {
       background: var(--yellow);
       color: #070807;
-      box-shadow: 0 0 14px var(--yellow-glow);
     }
 
-    /* CREATOR CARD */
+    /* CREATOR & PROFILE CARDS */
     .creator-card {
-      max-width: 460px;
-      margin: 20px auto;
+      max-width: 480px;
+      margin: 12px auto;
       background: var(--bg-card);
       border: 1px solid rgba(250, 204, 21, 0.3);
       border-radius: 18px;
-      padding: 28px 24px;
-      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.65);
+      padding: 24px 20px;
     }
 
     .creator-label {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.4px;
       color: #4ade80;
       font-weight: 700;
       margin-bottom: 6px;
@@ -380,11 +489,10 @@
 
     .creator-name {
       font-family: 'Orbitron', sans-serif;
-      font-size: 1.9rem;
+      font-size: 1.85rem;
       font-weight: 900;
       color: var(--yellow);
-      margin-bottom: 22px;
-      text-shadow: 0 0 18px var(--yellow-glow);
+      margin-bottom: 20px;
     }
 
     .social-row {
@@ -395,14 +503,13 @@
       border: 1px solid rgba(34, 197, 94, 0.25);
       border-radius: 12px;
       padding: 12px 14px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       gap: 10px;
     }
 
     .social-text {
       font-weight: 700;
-      font-size: 0.95rem;
-      color: var(--text-main);
+      font-size: 0.92rem;
     }
 
     .social-text span {
@@ -416,48 +523,74 @@
       background: rgba(34, 197, 94, 0.16);
       color: #4ade80;
       font-family: inherit;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       cursor: pointer;
-      transition: 0.2s;
     }
 
-    .copy-btn:hover {
-      background: var(--green);
+    /* WISHLIST */
+    .wish-form {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .wish-input {
+      flex: 1;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      background: #111611;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .wish-add-btn {
+      padding: 11px 16px;
+      border-radius: 10px;
+      border: none;
+      background: var(--yellow);
       color: #070807;
+      font-family: inherit;
+      font-weight: 800;
+      cursor: pointer;
     }
 
-    /* EXTRA TABS PLACEHOLDER CARDS */
-    .info-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
+    .wish-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
     }
 
-    .info-card {
+    .wish-item {
       background: var(--bg-card);
-      border: 1px solid rgba(34, 197, 94, 0.22);
-      border-radius: 14px;
-      padding: 18px;
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      padding: 11px 14px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 600;
     }
 
-    .info-card h3 {
-      color: var(--yellow);
-      font-size: 1.05rem;
-      margin-bottom: 8px;
+    .wish-del {
+      background: transparent;
+      border: none;
+      color: #f87171;
+      font-weight: 800;
+      cursor: pointer;
+      font-size: 0.95rem;
     }
 
-    .info-card p {
-      color: var(--text-muted);
-      font-size: 0.88rem;
-      line-height: 1.5;
-    }
-
-    /* MODAL FOR ROSTER */
+    /* MODAL */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.82);
+      background: rgba(0, 0, 0, 0.84);
       backdrop-filter: blur(6px);
       display: none;
       align-items: center;
@@ -476,7 +609,7 @@
       background: #0d110d;
       border: 1px solid var(--yellow);
       border-radius: 16px;
-      padding: 22px;
+      padding: 20px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.9), 0 0 25px var(--yellow-glow);
       animation: fadeIn 0.18s ease;
     }
@@ -492,7 +625,7 @@
 
     .modal-team-title {
       font-family: 'Orbitron', sans-serif;
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       font-weight: 800;
       color: var(--yellow);
     }
@@ -523,16 +656,22 @@
       border: 1px solid rgba(34, 197, 94, 0.25);
       padding: 10px 12px;
       border-radius: 10px;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 700;
     }
 
-    .player-role {
-      font-size: 0.74rem;
+    .roster-player.mvp-player {
+      border-color: var(--yellow);
+      background: rgba(250, 204, 21, 0.08);
+    }
+
+    .player-badge {
+      font-size: 0.7rem;
       padding: 3px 8px;
       border-radius: 6px;
-      background: rgba(250, 204, 21, 0.14);
+      background: rgba(250, 204, 21, 0.18);
       color: var(--yellow);
+      font-weight: 800;
     }
   </style>
 </head>
@@ -540,8 +679,8 @@
 
   <header>
     <div class="brand-group">
-      <div class="site-title" onclick="switchTab('ranking')">Citrus room</div>
-      <a href="#ranking" class="site-link-pill" onclick="copySiteLink(event)">
+      <div class="site-title" onclick="switchTab('home')">Citrus room</div>
+      <a href="#home" class="site-link-pill" onclick="copySiteLink(event)">
         🔗 citrus-room.bs
       </a>
     </div>
@@ -554,46 +693,76 @@
       </button>
 
       <div class="dropdown-menu" id="dropdownMenu">
-        <button class="menu-item" data-tab="creator" onclick="switchTab('creator')">
-          1. Создатель
+        <button class="menu-item" data-tab="creators" onclick="switchTab('creators')">
+          1. Создатели
         </button>
-        <button class="menu-item active-tab" data-tab="ranking" onclick="switchTab('ranking')">
-          2. Рейтинг команд <span class="menu-badge">TOP 7</span>
+        <button class="menu-item" data-tab="teams" onclick="switchTab('teams')">
+          2. Команды <span class="menu-badge">TOP 7</span>
         </button>
         <button class="menu-item" data-tab="matches" onclick="switchTab('matches')">
-          3. Матчи и сетка
+          3. Матчи
         </button>
-        <button class="menu-item" data-tab="transfers" onclick="switchTab('transfers')">
-          4. Трансферы
+        <button class="menu-item" data-tab="profile" onclick="switchTab('profile')">
+          4. Профиль
         </button>
-        <button class="menu-item" data-tab="rules" onclick="switchTab('rules')">
-          5. Регламент лиги
+        <button class="menu-item" data-tab="wishlist" onclick="switchTab('wishlist')">
+          5. Лист желаний
         </button>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- SECTION 2: TEAM RANKING (DEFAULT) -->
-    <section id="section-ranking" class="section active">
+    <!-- UPDATE BANNER -->
+    <div class="update-banner">
+      <span class="update-pill">v2.0 Обновление</span>
+      <div class="update-content">
+        <h3>Свежий патч сайта Citrus room (Декабрь 2026)</h3>
+        <p>Добавлены полные актуальные составы всех 7 команд, рейтинг лучших игроков (MVP), лента новостей Brawl Stars 2026 и обновлённое меню на три точки с «Листом желаний» и «Профилем».</p>
+      </div>
+    </div>
+
+    <!-- HOME: NEWS + BEST PLAYERS RATING -->
+    <section id="section-home" class="section active">
       <div class="section-header">
-        <h1 class="section-title">Рейтинг команд Brawl Stars</h1>
-        <span class="section-sub">Сезон 2026 • Листай таблицу вправо на телефоне</span>
+        <h1 class="section-title">Новости Brawl Stars 2026</h1>
+        <span class="section-sub">Главное меню • Декабрь 2026</span>
       </div>
 
-      <div class="ranking-scroll-wrap">
-        <div class="ranking-table" id="rankingTable"></div>
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="news-date">Декабрь 2026 • Киберспорт</span>
+          <h3>Финальный сплит Citrus room</h3>
+          <p>Команды закрыли трансферное окно и утвердили финальные тройки перед плей-офф. Главная интрига недели — дерби PiRaNiX против TSK Esports.</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">Ноябрь 2026 • Мета и баланс</span>
+          <h3>Осенние правки баланса 2026</h3>
+          <p>Обновлённый пул карт для Нокаута и Броулбола усилил контроль-бравлеров. Команды активно перестраивают драфты и баны под новый патч.</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">Октябрь 2026 • Обновление</span>
+          <h3>Зимний сезон рангового боя</h3>
+          <p>В ранговых матчах переработан подбор соперников и добавлены новые сезонные модификаторы, влияющие на подготовку киберспортивных составов.</p>
+        </article>
       </div>
+
+      <div class="section-header">
+        <h2 class="section-title">Рейтинг лучших игроков в каждой команде</h2>
+        <span class="section-sub">MVP составов 2026</span>
+      </div>
+
+      <div class="mvp-grid" id="mvpGrid"></div>
     </section>
 
-    <!-- SECTION 1: CREATOR -->
-    <section id="section-creator" class="section">
+    <!-- 1. CREATORS -->
+    <section id="section-creators" class="section">
       <div class="section-header">
-        <h2 class="section-title">Создатель проекта</h2>
+        <h2 class="section-title">Создатели</h2>
       </div>
 
       <div class="creator-card">
-        <div class="creator-label">Основатель Citrus room</div>
+        <div class="creator-label">Создатель проекта Citrus room</div>
         <div class="creator-name">CetuZ</div>
 
         <div class="social-row">
@@ -608,46 +777,72 @@
       </div>
     </section>
 
-    <!-- SECTION 3: MATCHES -->
+    <!-- 2. TEAMS -->
+    <section id="section-teams" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Команды и рейтинг</h2>
+        <span class="section-sub">Листай таблицу вправо на телефоне • Нажми «Состав»</span>
+      </div>
+
+      <div class="ranking-scroll-wrap">
+        <div class="ranking-table" id="rankingTable"></div>
+      </div>
+    </section>
+
+    <!-- 3. MATCHES -->
     <section id="section-matches" class="section">
       <div class="section-header">
-        <h2 class="section-title">Матчи и расписание</h2>
+        <h2 class="section-title">Матчи</h2>
       </div>
-      <div class="info-grid">
-        <div class="info-card">
-          <h3>PiraniX vs TSK Esports</h3>
-          <p>Центральный матч недели • Формат BO5 (Драфт, 3 бана на команду).</p>
+      <div class="news-grid">
+        <div class="news-card">
+          <span class="news-date">Скоро • BO5</span>
+          <h3>PiRaNiX vs TSK Esports</h3>
+          <p>Центральный матч тура • Драфт, 3 бана на команду • Прямой эфир для участников Citrus room.</p>
         </div>
-        <div class="info-card">
-          <h3>SSQ vs SKKT Astro</h3>
-          <p>Битва за топ-3 таблицы • Режимы: Захват кристаллов, Броулбол, Нокаут.</p>
+        <div class="news-card">
+          <span class="news-date">Скоро • BO5</span>
+          <h3>SKKT Astra vs MAD Esports</h3>
+          <p>Противостояние Timic и TinyMiny за очки в верхней части таблицы.</p>
         </div>
-      </div>
-    </section>
-
-    <!-- SECTION 4: TRANSFERS -->
-    <section id="section-transfers" class="section">
-      <div class="section-header">
-        <h2 class="section-title">Трансферное окно 2026</h2>
-      </div>
-      <div class="info-grid">
-        <div class="info-card">
-          <h3>Осенние решафлы</h3>
-          <p>Все составы команд конца лета 2026 зафиксированы перед стартом основного сплита Citrus room.</p>
+        <div class="news-card">
+          <span class="news-date">Скоро • BO5</span>
+          <h3>SSQ vs TRNL</h3>
+          <p>Режимы серии: Захват кристаллов, Броулбол, Нокаут.</p>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 5: RULES -->
-    <section id="section-rules" class="section">
+    <!-- 4. PROFILE -->
+    <section id="section-profile" class="section">
       <div class="section-header">
-        <h2 class="section-title">Регламент Citrus room</h2>
+        <h2 class="section-title">Профиль</h2>
       </div>
-      <div class="info-grid">
-        <div class="info-card">
-          <h3>Система очков</h3>
-          <p>За победу в серии начисляется +1 победа в общий зачет. При равенстве побед учитывается разница карт и личная встреча.</p>
+      <div class="creator-card">
+        <div class="creator-label">Аккаунт игрока Citrus room</div>
+        <div class="creator-name">PNX|CetuZ</div>
+        <div class="social-row">
+          <div class="social-text">Команда: <span>PiRaNiX</span></div>
         </div>
+        <div class="social-row">
+          <div class="social-text">Статус: <span>MVP команды • Создатель сайта</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WISHLIST -->
+    <section id="section-wishlist" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Лист желаний</h2>
+        <span class="section-sub">Сохраняется прямо на твоём телефоне</span>
+      </div>
+
+      <div class="creator-card" style="max-width: 600px;">
+        <div class="wish-form">
+          <input type="text" id="wishInput" class="wish-input" placeholder="Например: скин на Рико, турнир 3v3..." />
+          <button class="wish-add-btn" onclick="addWish()">Добавить</button>
+        </div>
+        <ul class="wish-list" id="wishList"></ul>
       </div>
     </section>
   </main>
@@ -667,15 +862,12 @@
     const teamsData = [
       {
         rank: 1,
-        name: "PiraniX",
+        name: "PiRaNiX",
         wins: 14,
         losses: 2,
         created: "Август 2026",
-        roster: [
-          { nick: "C1TuS|PX", role: "Капитан / Мид" },
-          { nick: "DeMaster", role: "Лейн / Агро" },
-          { nick: "SilVeR", role: "Саппорт / Танк" }
-        ]
+        mvp: "CetuZ",
+        roster: ["PNX|CetuZ", "PNX|SilVeR", "PNX|EXcute"]
       },
       {
         rank: 2,
@@ -683,47 +875,35 @@
         wins: 12,
         losses: 4,
         created: "Август 2026",
-        roster: [
-          { nick: "LennoX", role: "Капитан" },
-          { nick: "Zerox", role: "Мид" },
-          { nick: "Sanchez", role: "Лейн" }
-        ]
+        mvp: "Ressik",
+        roster: ["TSK|Lennox", "TSK|Bachi", "TSK|Ressik"]
       },
       {
         rank: 3,
-        name: "SSQ",
+        name: "3OROL Esports",
         wins: 10,
         losses: 6,
-        created: "Конец августа 2026",
-        roster: [
-          { nick: "SSQ | Kairo", role: "Мид" },
-          { nick: "SSQ | Vex", role: "Лейн" },
-          { nick: "SSQ | Raze", role: "Саппорт" }
-        ]
+        created: "Август 2026",
+        mvp: "Axell",
+        roster: ["3RL|Axell", "3RL|Malberry", "3RL|StaS"]
       },
       {
         rank: 4,
-        name: "SKKT Astro",
+        name: "TRNL",
         wins: 9,
         losses: 7,
         created: "Конец лета 2026",
-        roster: [
-          { nick: "Astro | Nova", role: "Капитан" },
-          { nick: "Astro | Flash", role: "Лейн" },
-          { nick: "Astro | Orbit", role: "Мид" }
-        ]
+        mvp: "Caine",
+        roster: ["TRNL|Caine", "TRNL|Flipson", "TRNL|QLa"]
       },
       {
         rank: 5,
-        name: "3OROL Esports",
+        name: "SSQ",
         wins: 7,
         losses: 9,
-        created: "Август 2026",
-        roster: [
-          { nick: "3OROL | King", role: "Мид" },
-          { nick: "3OROL | Shadow", role: "Лейн" },
-          { nick: "3OROL | Frost", role: "Саппорт" }
-        ]
+        created: "Конец августа 2026",
+        mvp: "Fratila",
+        roster: ["SSQ|Fratila", "SSQ|Obsidian", "SSQ|Ммшк.Бтв"]
       },
       {
         rank: 6,
@@ -731,25 +911,42 @@
         wins: 5,
         losses: 11,
         created: "Конец августа 2026",
-        roster: [
-          { nick: "MAD | Fury", role: "Агро" },
-          { nick: "MAD | Ghost", role: "Мид" },
-          { nick: "MAD | Spike", role: "Лейн" }
-        ]
+        mvp: "TinyMiny",
+        roster: ["MAD|TinyMiny", "MAD|PaePea", "MAD|Polarly"]
       },
       {
         rank: 7,
-        name: "TRNL",
+        name: "SKKT Astra",
         wins: 3,
         losses: 13,
         created: "Конец лета 2026",
-        roster: [
-          { nick: "TRNL | Ace", role: "Капитан" },
-          { nick: "TRNL | Blaze", role: "Лейн" },
-          { nick: "TRNL | Neo", role: "Саппорт" }
-        ]
+        mvp: "Timic",
+        roster: ["SKKT|Sobol", "SKKT|Timic", "KIDSKY2DAY"]
       }
     ];
+
+    const bestPlayersRating = [
+      { team: "PiRaNiX", player: "CetuZ" },
+      { team: "SKKT Astra", player: "Timic" },
+      { team: "MAD", player: "TinyMiny" },
+      { team: "SSQ", player: "Fratila" },
+      { team: "TRNL", player: "Caine" },
+      { team: "3RL", player: "Axell" },
+      { team: "TSK", player: "Ressik" }
+    ];
+
+    function renderMVP() {
+      const mvpGrid = document.getElementById("mvpGrid");
+      mvpGrid.innerHTML = bestPlayersRating.map(item => `
+        <div class="mvp-card">
+          <div>
+            <div class="mvp-team">${item.team}</div>
+            <div class="mvp-name">${item.player}</div>
+          </div>
+          <div class="mvp-rank">★ Лучший</div>
+        </div>
+      `).join("");
+    }
 
     function renderTeams() {
       const container = document.getElementById("rankingTable");
@@ -765,11 +962,31 @@
       `).join("");
     }
 
+    function openRoster(index) {
+      const team = teamsData[index];
+      document.getElementById("modalTeamName").textContent = `Состав ${team.name}`;
+      const list = document.getElementById("modalRosterList");
+      list.innerHTML = team.roster.map(nick => {
+        const isMvp = nick.toLowerCase().includes(team.mvp.toLowerCase());
+        return `
+          <li class="roster-player ${isMvp ? 'mvp-player' : ''}">
+            <span>${nick}</span>
+            ${isMvp ? '<span class="player-badge">★ Лучший игрок</span>' : ''}
+          </li>
+        `;
+      }).join("");
+      document.getElementById("rosterModal").classList.add("open");
+    }
+
+    function closeModal(event) {
+      if (!event || event.target.id === "rosterModal") {
+        document.getElementById("rosterModal").classList.remove("open");
+      }
+    }
+
     function toggleMenu() {
-      const menu = document.getElementById("dropdownMenu");
-      const btn = document.getElementById("dotsBtn");
-      menu.classList.toggle("open");
-      btn.classList.toggle("active");
+      document.getElementById("dropdownMenu").classList.toggle("open");
+      document.getElementById("dotsBtn").classList.toggle("active");
     }
 
     function switchTab(tabName) {
@@ -784,25 +1001,6 @@
       document.getElementById("dotsBtn").classList.remove("active");
     }
 
-    function openRoster(index) {
-      const team = teamsData[index];
-      document.getElementById("modalTeamName").textContent = `Состав ${team.name}`;
-      const list = document.getElementById("modalRosterList");
-      list.innerHTML = team.roster.map(p => `
-        <li class="roster-player">
-          <span>${p.nick}</span>
-          <span class="player-role">${p.role}</span>
-        </li>
-      `).join("");
-      document.getElementById("rosterModal").classList.add("open");
-    }
-
-    function closeModal(event) {
-      if (!event || event.target.id === "rosterModal") {
-        document.getElementById("rosterModal").classList.remove("open");
-      }
-    }
-
     function copyText(text, btn) {
       navigator.clipboard.writeText(text).then(() => {
         const old = btn.textContent;
@@ -813,13 +1011,41 @@
 
     function copySiteLink(e) {
       e.preventDefault();
-      const url = window.location.href;
-      navigator.clipboard.writeText(url).then(() => {
+      navigator.clipboard.writeText(window.location.href).then(() => {
         const pill = e.currentTarget;
         const old = pill.innerHTML;
-        pill.innerHTML = "✅ Ссылка скопирована";
+        pill.innerHTML = "✅ Скопировано";
         setTimeout(() => pill.innerHTML = old, 1600);
       });
+    }
+
+    // WISHLIST (LocalStorage)
+    let wishes = JSON.parse(localStorage.getItem("citrus_wishes") || '["Провести турнир Citrus Cup 2026", "Выбить скин на Рико"]');
+
+    function renderWishes() {
+      const list = document.getElementById("wishList");
+      list.innerHTML = wishes.map((w, i) => `
+        <li class="wish-item">
+          <span>${w}</span>
+          <button class="wish-del" onclick="deleteWish(${i})">✕</button>
+        </li>
+      `).join("");
+    }
+
+    function addWish() {
+      const input = document.getElementById("wishInput");
+      const val = input.value.trim();
+      if (!val) return;
+      wishes.push(val);
+      localStorage.setItem("citrus_wishes", JSON.stringify(wishes));
+      input.value = "";
+      renderWishes();
+    }
+
+    function deleteWish(index) {
+      wishes.splice(index, 1);
+      localStorage.setItem("citrus_wishes", JSON.stringify(wishes));
+      renderWishes();
     }
 
     document.addEventListener("click", (e) => {
@@ -830,7 +1056,9 @@
       }
     });
 
+    renderMVP();
     renderTeams();
+    renderWishes();
   </script>
 </body>
 </html>
